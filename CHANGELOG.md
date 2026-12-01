@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-01
+
 ### Added
 
 - Add a per-view Hide when setting to hide individual cards with zero or blank summaries, or nonzero numeric summaries.
@@ -39,7 +41,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add a Summary only Bases view that renders configured summaries as cards.
 - Add Card width and Card height sliders to Summary only view settings.
 
-[Unreleased]: https://github.com/TylerCarrol/obsidian-summary-only/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/TylerCarrol/obsidian-summary-only/compare/v0.3.0...HEAD
+
+[0.3.0]: https://github.com/TylerCarrol/obsidian-summary-only/compare/v0.2.0...v0.3.0
 
 [0.2.0]: https://github.com/TylerCarrol/obsidian-summary-only/compare/v0.1.2...v0.2.0
 
